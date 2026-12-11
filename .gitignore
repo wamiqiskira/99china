@@ -1,0 +1,4 @@
+data.json
+uploads/
+node_modules/
+.env.local

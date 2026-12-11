@@ -1,0 +1,150 @@
+{
+  "restaurants": {
+    "main": {
+      "id": "main",
+      "slug": "99-china-town",
+      "name": "99 China Town",
+      "settings": {
+        "address": "",
+        "tableCount": 12,
+        "hotelName": "99 China Town",
+        "tagline": "A little taste of the Orient",
+        "whatsapp": "",
+        "currency": "₹",
+        "deliveryNote": "Delivery details and charges are confirmed on WhatsApp.",
+        "zomatoUrl": "",
+        "swiggyUrl": ""
+      },
+      "items": [
+        {
+          "id": "m1",
+          "name": "Crispy Chilli Chicken",
+          "description": "Golden fried chicken, tossed with chilli, garlic and spring onion.",
+          "price": 320,
+          "category": "Starters",
+          "photo": "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=900&q=85",
+          "available": true,
+          "featured": true,
+          "photos": [
+            "https://images.unsplash.com/photo-1604908176997-125f25cc6f3d?auto=format&fit=crop&w=900&q=85"
+          ],
+          "hotSeller": true
+        },
+        {
+          "id": "m2",
+          "name": "Veg Spring Rolls",
+          "description": "Crisp pastry filled with wok-tossed vegetables. Served with plum dip.",
+          "price": 220,
+          "category": "Starters",
+          "photo": "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=85",
+          "available": true,
+          "featured": false,
+          "photos": [
+            "https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=900&q=85"
+          ],
+          "hotSeller": false
+        },
+        {
+          "id": "m3",
+          "name": "Schezwan Paneer",
+          "description": "Paneer bites in a bold, house-made Schezwan sauce.",
+          "price": 280,
+          "category": "Starters",
+          "photo": "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=900&q=85",
+          "available": true,
+          "featured": false,
+          "photos": [
+            "https://images.unsplash.com/photo-1567188040759-fb8a883dc6d8?auto=format&fit=crop&w=900&q=85"
+          ],
+          "hotSeller": false
+        },
+        {
+          "id": "m4",
+          "name": "Chicken Hakka Noodles",
+          "description": "Wok-fired noodles with tender chicken and crunchy vegetables.",
+          "price": 340,
+          "category": "Noodles & Rice",
+          "photo": "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=900&q=85",
+          "available": true,
+          "featured": true,
+          "photos": [
+            "https://images.unsplash.com/photo-1569718212165-3a8278d5f624?auto=format&fit=crop&w=900&q=85"
+          ],
+          "hotSeller": true
+        },
+        {
+          "id": "m5",
+          "name": "Veg Fried Rice",
+          "description": "Fragrant rice, wok-tossed with vegetables and a touch of soy.",
+          "price": 260,
+          "category": "Noodles & Rice",
+          "photo": "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=85",
+          "available": true,
+          "featured": false,
+          "photos": [
+            "https://images.unsplash.com/photo-1512058564366-18510be2db19?auto=format&fit=crop&w=900&q=85"
+          ],
+          "hotSeller": false
+        },
+        {
+          "id": "m6",
+          "name": "Dragon Chicken",
+          "description": "Our signature fiery-sweet chicken with cashew and red chilli.",
+          "price": 380,
+          "category": "House Favourites",
+          "photo": "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=900&q=85",
+          "available": true,
+          "featured": true,
+          "photos": [
+            "https://images.unsplash.com/photo-1603133872878-684f208fb84b?auto=format&fit=crop&w=900&q=85"
+          ],
+          "hotSeller": true
+        },
+        {
+          "id": "m7",
+          "name": "Chilli Garlic Prawns",
+          "description": "Juicy prawns tossed in a fragrant chilli-garlic wok sauce.",
+          "price": 460,
+          "category": "House Favourites",
+          "photo": "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=900&q=85",
+          "available": true,
+          "featured": false,
+          "photos": [
+            "https://images.unsplash.com/photo-1565680018434-b513d5e5fd47?auto=format&fit=crop&w=900&q=85"
+          ],
+          "hotSeller": false
+        },
+        {
+          "id": "m8",
+          "name": "Chocolate Spring Rolls",
+          "description": "Warm, crisp rolls with a molten chocolate centre.",
+          "price": 210,
+          "category": "Desserts & Drinks",
+          "photo": "https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=900&q=85",
+          "available": true,
+          "featured": false,
+          "photos": [
+            "https://images.unsplash.com/photo-1551024506-0bccd828d307?auto=format&fit=crop&w=900&q=85"
+          ],
+          "hotSeller": false
+        },
+        {
+          "id": "m9",
+          "name": "Lime & Mint Cooler",
+          "description": "Fresh lime, garden mint and a little fizz.",
+          "price": 140,
+          "category": "Desserts & Drinks",
+          "photo": "https://images.unsplash.com/photo-1513558161293-cdaf765edfd7?auto=format&fit=crop&w=900&q=85",
+          "available": true,
+          "featured": false,
+          "photos": [
+            "https://images.unsplash.com/photo-1513558161293-cdaf765edfd7?auto=format&fit=crop&w=900&q=85"
+          ],
+          "hotSeller": false
+        }
+      ],
+      "orders": []
+    }
+  },
+  "users": []
+}
