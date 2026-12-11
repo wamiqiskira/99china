@@ -5,7 +5,7 @@ A small, dependency-free Node.js website for a restaurant menu, table ordering, 
 ## Run it
 
 1. Install [Node.js](https://nodejs.org/) 18 or newer.
-2. Copy `.env.example` to `.env.local` and set a private admin password.
+2. Copy `.env.local.example` to `.env.local` and set a private admin password.
 3. Open a terminal in this folder and run `npm start`.
 4. Open [http://localhost:3000](http://localhost:3000) for the customer menu or [http://localhost:3000/admin](http://localhost:3000/admin) for the admin portal.
 
